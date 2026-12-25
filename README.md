@@ -3,6 +3,8 @@
 > **Your AI agent is too polite to tell you your pricing, copy, or landing page sucks.**
 > Connect Claude Code, Cursor, Codex, Windsurf, or Claude Desktop to skeptical North American buyers in one command — run instant URL roasts, A vs B showdowns, live follow-up negotiations, and full 15–300 buyer reports delivered as clean Markdown right inside your editor or PR.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anzy-renlab-ai-scout-mcp-8ef76dc4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anzy-renlab-ai-scout-mcp-8ef76dc4)
+
 [![Live MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-9A5518?style=flat-square)](https://scout.renlab.ai/agents)
 [![Zero API Key Sandbox](https://img.shields.io/badge/Start-0%20API%20Key%20Required-0F766E?style=flat-square)](https://scout.renlab.ai/agents)
 [![MIT License](https://img.shields.io/badge/License-MIT-444?style=flat-square)](LICENSE)
