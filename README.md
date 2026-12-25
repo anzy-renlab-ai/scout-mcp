@@ -24,9 +24,9 @@ Immediately unlocks built-in slash commands in Claude Code:
 - `/mcp__scout__ab-showdown` — Forced-choice Option A vs Option B showdown
 - `/mcp__scout__pr-buyer-review` — Generate a GitHub PR buyer review comment + 1200×630 PNG scorecard
 
-### Cursor (1-Click Install or `.cursor/mcp.json`)
+### Cursor & Claude.ai (1-Click Install)
 
-👉 [**Add SCOUT MCP to Cursor**](cursor://anysphere.cursor-deeplink/mcp/install?name=scout&config=eyJ1cmwiOiJodHRwczovL3Njb3V0LnJlbmxhYi5haS9tY3AifQ%3D%3D)
+👉 [**Add SCOUT MCP to Cursor**](cursor://anysphere.cursor-deeplink/mcp/install?name=scout&config=eyJ1cmwiOiJodHRwczovL3Njb3V0LnJlbmxhYi5haS9tY3AifQ%3D%3D) · [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SCOUT&connectorUrl=https%3A%2F%2Fscout.renlab.ai%2Fmcp)
 
 Or paste into `.cursor/mcp.json` (also works for Windsurf):
 

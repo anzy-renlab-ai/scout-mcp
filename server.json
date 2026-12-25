@@ -1,9 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "ai.renlab/scout-buyers",
-  "title": "SCOUT Buyers — Adversarial North American Buyer Research",
-  "description": "Give Claude Code, Cursor & AI agents skeptical US buyer panels: instant URL/pricing roasts, A/B showdowns, live follow-up interrogation, and 15-300 buyer Markdown reports.",
-  "version": "3.1.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.anzy-renlab-ai/scout-mcp",
+  "title": "SCOUT Buyers — Adversarial US Buyer Research",
+  "description": "Skeptical US buyer panels for AI agents: URL/pricing roasts, A/B showdowns, live follow-ups & Markdown reports.",
+  "version": "1.0.0",
   "websiteUrl": "https://scout.renlab.ai/agents",
   "repository": {
     "url": "https://github.com/anzy-renlab-ai/scout-mcp",
