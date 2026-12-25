@@ -1,0 +1,79 @@
+name: "SCOUT US Buyer PR Review"
+description: "Run an adversarial North American buyer roast on a URL, pricing page, or copy diff and post a PR comment with a 1200x630 PNG scorecard."
+branding:
+  icon: "users"
+  color: "orange"
+inputs:
+  url:
+    description: "Public preview or production URL to roast (optional if prompt is provided)."
+    required: false
+    default: ""
+  prompt:
+    description: "Pricing copy, feature description, or evaluation focus."
+    required: false
+    default: ""
+  audience:
+    description: "Buyer preset (us_smb_saas, us_founders, us_midmarket, us_consumers) or custom North America buyer segment."
+    required: false
+    default: "us_smb_saas"
+  api_key:
+    description: "Optional free SCOUT API key (sk_scout_...) for 5 buyers/run. Leave empty to use the zero-key 3-buyer sandbox."
+    required: false
+    default: ""
+  post_comment:
+    description: "Automatically post or update a sticky PR comment when running on pull_request events."
+    required: false
+    default: "true"
+  github_token:
+    description: "GitHub token used to post the PR comment."
+    required: false
+    default: "${{ github.token }}"
+outputs:
+  report_path:
+    description: "Path to the generated Markdown report."
+    value: "${{ steps.roast.outputs.report_path }}"
+runs:
+  using: "composite"
+  steps:
+    - name: Run SCOUT US Buyer Roast
+      id: roast
+      shell: bash
+      env:
+        SCOUT_API_KEY: "${{ inputs.api_key }}"
+        SCOUT_URL: "${{ inputs.url }}"
+        SCOUT_PROMPT: "${{ inputs.prompt }}"
+        SCOUT_AUDIENCE: "${{ inputs.audience }}"
+      run: |
+        TARGET="${SCOUT_URL}"
+        if [ -n "${SCOUT_PROMPT}" ]; then
+          TARGET="${SCOUT_URL:+${SCOUT_URL} — }${SCOUT_PROMPT}"
+        fi
+        if [ -z "${TARGET}" ]; then
+          echo "::error::Provide either inputs.url or inputs.prompt for SCOUT Buyer Review."
+          exit 1
+        fi
+        node "${{ github.action_path }}/bin/scout-mcp.mjs" roast "${TARGET}" \
+          --audience "${SCOUT_AUDIENCE}" \
+          --pr-comment \
+          --out /tmp/scout-buyer-pr-comment.md
+        echo "report_path=/tmp/scout-buyer-pr-comment.md" >> "$GITHUB_OUTPUT"
+
+    - name: Post Sticky PR Comment
+      if: inputs.post_comment == 'true' && github.event_name == 'pull_request'
+      shell: bash
+      env:
+        GH_TOKEN: "${{ inputs.github_token }}"
+        PR_NUMBER: "${{ github.event.pull_request.number }}"
+      run: |
+        {
+          echo "<!-- scout-buyer-review -->"
+          cat /tmp/scout-buyer-pr-comment.md
+        } > /tmp/scout-comment-body.md
+        EXISTING=$(gh api "repos/${{ github.repository }}/issues/${PR_NUMBER}/comments" \
+          --jq '.[] | select(.body | contains("<!-- scout-buyer-review -->")) | .id' | head -n 1 || true)
+        if [ -n "${EXISTING}" ]; then
+          gh api --method PATCH "repos/${{ github.repository }}/issues/comments/${EXISTING}" \
+            -F body=@/tmp/scout-comment-body.md >/dev/null
+        else
+          gh pr comment "${PR_NUMBER}" --body-file /tmp/scout-comment-body.md
+        fi

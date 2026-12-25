@@ -1,0 +1,48 @@
+{
+  "name": "scout-buyers-mcp",
+  "version": "1.0.0",
+  "description": "MCP server, CLI, Agent Skill & GitHub Action for SCOUT — adversarial North American buyer panels, A/B showdowns, live buyer interrogation, and in-agent Markdown reports.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://scout.renlab.ai/agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anzy-renlab-ai/scout-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anzy-renlab-ai/scout-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "cursor",
+    "ai-agents",
+    "user-research",
+    "pricing-validation",
+    "landing-page-roast",
+    "ab-testing",
+    "buyer-personas"
+  ],
+  "bin": {
+    "scout-mcp": "./bin/scout-mcp.mjs",
+    "scout-buyers": "./bin/scout-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "SKILL.md",
+    "server.json",
+    "glama.json",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/scout-mcp.mjs --stdio",
+    "test": "node ./tests/smoke.mjs"
+  }
+}

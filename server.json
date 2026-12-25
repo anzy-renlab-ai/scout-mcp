@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "ai.renlab/scout-buyers",
+  "title": "SCOUT Buyers — Adversarial North American Buyer Research",
+  "description": "Give Claude Code, Cursor & AI agents skeptical US buyer panels: instant URL/pricing roasts, A/B showdowns, live follow-up interrogation, and 15-300 buyer Markdown reports.",
+  "version": "3.1.0",
+  "websiteUrl": "https://scout.renlab.ai/agents",
+  "repository": {
+    "url": "https://github.com/anzy-renlab-ai/scout-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scout.renlab.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Works immediately with 0 API key (3-buyer sandbox). Pass 'Bearer sk_scout_...' from https://scout.renlab.ai/agents for 5 buyers + 300-buyer studies.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

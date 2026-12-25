@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      scoutApiKey:
+        type: string
+        description: "Optional free SCOUT API key (sk_scout_...) from https://scout.renlab.ai/agents. Leave empty for instant 0-key 3-buyer sandbox."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/scout-mcp.mjs', '--stdio'],
+      env: config && config.scoutApiKey ? { SCOUT_API_KEY: config.scoutApiKey } : {}
+    })
