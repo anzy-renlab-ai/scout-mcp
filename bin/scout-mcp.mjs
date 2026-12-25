@@ -10,7 +10,10 @@
  *   2. Direct CLI:
  *      scout-buyers roast <url-or-prompt> [--audience ...] [--pr-comment] [--out report.md]
  *      scout-buyers ab "<option_a>" "<option_b>" [--context ...] [--audience ...] [--pr-comment] [--out report.md]
- *      scout-buyers ask <slug> "<question>" [--buyer "Maya Chen"]
+ *      scout-buyers diff [--context "..."] [--audience ...] [--pr-comment] < git.diff
+      Audit a local unified git diff (piped via stdin) against skeptical US buyers before deploying.
+
+  scout-buyers ask <slug> "<question>" [--buyer "Maya Chen"]
  *      scout-buyers report <slug-or-plan-id> [--pr-comment] [--out report.md]
  */
 
@@ -147,6 +150,9 @@ Usage:
   scout-buyers ab "<option_a>" "<option_b>" [--context "..."] [--audience ...] [--pr-comment] [--out report.md]
       Run a forced-choice Option A vs Option B buyer showdown (~7s).
 
+  scout-buyers diff [--context "..."] [--audience ...] [--pr-comment] < git.diff
+      Audit a local unified git diff (piped via stdin) against skeptical US buyers before deploying.
+
   scout-buyers ask <slug> "<question>" [--buyer "Maya Chen"]
       Interrogate buyers live from an existing roast/AB slug (~3s).
 
@@ -198,6 +204,23 @@ async function main() {
       option_a: positional[0],
       option_b: positional[1],
       context: flags.context || "",
+      audience: flags.audience || "us_smb_saas",
+    });
+    emitOutput(md, flags.out);
+    return;
+  }
+
+  if (cmd === "diff") {
+    const chunks = [];
+    for await (const chunk of process.stdin) chunks.push(chunk);
+    const rawDiff = Buffer.concat(chunks).toString("utf8").trim();
+    if (!rawDiff) {
+      process.stderr.write("Pipe a unified git diff via stdin, e.g.: git diff Pricing.tsx | scout-buyers diff --pr-comment\n");
+      process.exit(2);
+    }
+    const md = await apiCall("POST", `/api/v1/audit-diff?format=${fmt}`, {
+      diff: rawDiff,
+      context: flags.context || positional.join(" ").trim() || "Pre-deploy pricing/landing diff",
       audience: flags.audience || "us_smb_saas",
     });
     emitOutput(md, flags.out);
