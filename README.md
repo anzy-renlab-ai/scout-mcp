@@ -5,11 +5,11 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anzy-renlab-ai-scout-mcp-8ef76dc4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anzy-renlab-ai-scout-mcp-8ef76dc4)
 
-[![Live MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-9A5518?style=flat-square)](https://scout.renlab.ai/agents)
-[![Zero API Key Sandbox](https://img.shields.io/badge/Start-0%20API%20Key%20Required-0F766E?style=flat-square)](https://scout.renlab.ai/agents)
+[![Live MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-9A5518?style=flat-square)](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
+[![Zero API Key Sandbox](https://img.shields.io/badge/Start-0%20API%20Key%20Required-0F766E?style=flat-square)](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
 [![MIT License](https://img.shields.io/badge/License-MIT-444?style=flat-square)](LICENSE)
 
-[![SCOUT A vs B Buyer Scorecard Example](https://scout.renlab.ai/p/g9net7sgk9/card.png)](https://scout.renlab.ai/p/g9net7sgk9)
+[![SCOUT A vs B Buyer Scorecard Example](https://scout.renlab.ai/p/g9net7sgk9/card.png)](https://scout.renlab.ai/p/g9net7sgk9?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
 
 ---
 
@@ -55,7 +55,7 @@ Or paste into `.cursor/mcp.json` (also works for Windsurf):
 }
 ```
 
-*(Optional: add `"env": { "SCOUT_API_KEY": "sk_scout_..." }` or HTTP header `"Authorization": "Bearer sk_scout_..."` from [scout.renlab.ai/agents](https://scout.renlab.ai/agents) to upgrade from the free 3-buyer sandbox to **5 buyers/run + 500 free monthly credits + 15–300 buyer studies**.)*
+*(Optional: add `"env": { "SCOUT_API_KEY": "sk_scout_..." }` or HTTP header `"Authorization": "Bearer sk_scout_..."` from [scout.renlab.ai/agents](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme) to upgrade from the free 3-buyer sandbox to **5 buyers/run + 500 free monthly credits + 15–300 buyer studies**.)*
 
 ### Agent Skill (`SKILL.md` for Claude Code, Codex & OpenClaw)
 
@@ -123,7 +123,7 @@ Every tool returns **both** publication-grade executive Markdown (ready to read 
 
 ## Try & Inspect Online via Glama MCP Directory
 
-You can browse SCOUT's tools, check its server quality score, and test it live in your browser using the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector) — or test `POST https://scout.renlab.ai/mcp` directly on [scout.renlab.ai/agents](https://scout.renlab.ai/agents).
+You can browse SCOUT's tools, check its server quality score, and test it live in your browser using the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector) — or test `POST https://scout.renlab.ai/mcp` directly on [scout.renlab.ai/agents](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme).
 
 ---
 
@@ -144,8 +144,8 @@ You can browse SCOUT's tools, check its server quality score, and test it live i
 - **OpenAPI 3.1 (GPT Actions / LangChain / CrewAI / n8n):** `https://scout.renlab.ai/openapi.json`
 - **Agent Discovery (`llms.txt`):** `https://scout.renlab.ai/llms.txt`
 - **Skill File (`SKILL.md`):** `https://scout.renlab.ai/skill.md`
-- **Web URL Roast & Gallery:** `https://scout.renlab.ai/roast`
+- **Web URL Roast & Gallery:** [scout.renlab.ai/roast](https://scout.renlab.ai/roast?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
 
 ## License
 
-MIT © [RENLAB / SCOUT](https://scout.renlab.ai)
+MIT © [RENLAB / SCOUT](https://scout.renlab.ai/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
