@@ -123,7 +123,9 @@ Every tool returns **both** publication-grade executive Markdown (ready to read 
 
 ## Try & Inspect Online via Glama MCP Directory
 
-You can browse SCOUT's tools, check its server quality score, and test it live in your browser using the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector) — or test `POST https://scout.renlab.ai/mcp` directly on [scout.renlab.ai/agents](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme).
+[![SCOUT MCP on Glama](https://glama.ai/mcp/servers/anzy-renlab-ai/scout-mcp/badge)](https://glama.ai/mcp/servers/anzy-renlab-ai/scout-mcp)
+
+You can browse SCOUT's tools, check its server quality score, and test it live in your browser on the [SCOUT MCP Glama Server Listing](https://glama.ai/mcp/servers/anzy-renlab-ai/scout-mcp) or via [Glama MCP Inspector](https://glama.ai/mcp/inspector) — or test `POST https://scout.renlab.ai/mcp` directly on [scout.renlab.ai/agents](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme).
 
 ---
 
