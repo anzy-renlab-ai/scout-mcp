@@ -1,10 +1,10 @@
 {
   "name": "scout-buyers-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server, CLI, Agent Skill & GitHub Action for SCOUT — adversarial North American buyer panels, A/B showdowns, live buyer interrogation, and in-agent Markdown reports.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://scout.renlab.ai/agents",
+  "homepage": "https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_pkg",
   "repository": {
     "type": "git",
     "url": "https://github.com/anzy-renlab-ai/scout-mcp.git"
