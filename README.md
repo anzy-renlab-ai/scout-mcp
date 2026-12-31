@@ -9,6 +9,9 @@
 [![Zero API Key Sandbox](https://img.shields.io/badge/Start-0%20API%20Key%20Required-0F766E?style=flat-square)](https://scout.renlab.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
 [![MIT License](https://img.shields.io/badge/License-MIT-444?style=flat-square)](LICENSE)
 
+> 🎁 **Free Developer Account (1-Click Google Signup):** Claim **700 instant credits** (500 base + 200 bonus via code `V4UDJKE3`, plus +300 after your first study = **1,000 free credits**) + your free `SCOUT_API_KEY` to unlock **5-buyer full panels, 15–300 buyer studies, and unlimited saved history** → [**Claim 700 Free Credits & API Key →**](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_register)
+
+
 [![SCOUT A vs B Buyer Scorecard Example](https://scout.renlab.ai/p/g9net7sgk9/card.png)](https://scout.renlab.ai/p/g9net7sgk9?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_readme)
 
 ---
