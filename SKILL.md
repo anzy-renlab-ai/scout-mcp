@@ -27,7 +27,7 @@ claude mcp add --transport http scout https://scout.renlab.ai/mcp
 }
 ```
 
-*(Optional: add `"headers": {"Authorization": "Bearer sk_scout_..."}` from `https://scout.renlab.ai/agents` to upgrade from 3-buyer sandbox to 5-buyer panels + 300-buyer studies with zero per-seat viewer fees.)*
+*(Optional: add `"headers": {"Authorization": "Bearer sk_scout_..."}` from `https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_skill` (1,000 free credits via code `V4UDJKE3`) to upgrade from 3-buyer sandbox to 5-buyer panels + 300-buyer studies with zero per-seat viewer fees.)*
 
 ## 2. Zero-Install CLI Fallback (No MCP Needed)
 

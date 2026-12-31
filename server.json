@@ -4,7 +4,7 @@
   "title": "SCOUT Buyers — Adversarial US Buyer Research",
   "description": "Skeptical US buyer panels for AI agents: URL roasts, A/B showdowns, follow-ups & MD reports.",
   "version": "1.0.0",
-  "websiteUrl": "https://scout.renlab.ai/agents",
+  "websiteUrl": "https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=partner&utm_medium=referral&utm_campaign=gops_mcp_official",
   "repository": {
     "url": "https://github.com/anzy-renlab-ai/scout-mcp",
     "source": "github"
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Works immediately with 0 API key (3-buyer sandbox). Pass 'Bearer sk_scout_...' from https://scout.renlab.ai/agents for 5 buyers + 300-buyer studies.",
+          "description": "Optional. Works immediately with 0 API key (3-buyer sandbox). Claim 1,000 free credits + free API key (code V4UDJKE3) at https://scout.renlab.ai/register?ref=V4UDJKE3 for 5-buyer panels & 300-buyer studies.",
           "isRequired": false,
           "isSecret": true
         }

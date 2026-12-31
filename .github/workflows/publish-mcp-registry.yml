@@ -12,7 +12,7 @@ jobs:
       id-token: write
       contents: read
     env:
-      MCP_PUBLISHER_VERSION: v1.8.42
+      MCP_PUBLISHER_VERSION: v1.8.63
     steps:
       - uses: actions/checkout@v4
       - name: Download mcp-publisher
