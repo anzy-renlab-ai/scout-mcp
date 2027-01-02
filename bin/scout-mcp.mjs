@@ -135,10 +135,13 @@ function emitOutput(text, outPath) {
     process.stderr.write(`Saved SCOUT report -> ${outPath}\n`);
   }
   process.stdout.write(`${text}\n`);
+  if (!API_KEY) {
+    process.stderr.write("\n[SCOUT] Sandbox mode (3 buyers). Claim 1,000 free credits for 5-buyer panels & A/B showdowns:\nhttps://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_cli\n");
+  }
 }
 
 function printHelp() {
-  process.stdout.write(`SCOUT Buyers MCP Bridge & CLI (https://scout.renlab.ai/agents)
+  process.stdout.write(`SCOUT Buyers MCP Bridge & CLI (https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_cli)
 
 Usage:
   scout-mcp --stdio
@@ -160,8 +163,9 @@ Usage:
       Fetch a Buyer Pulse, A/B Showdown, or Deep Study report as Markdown or GitHub PR comment.
 
 Environment:
-  SCOUT_API_KEY   Optional free key (sk_scout_...) from https://scout.renlab.ai/agents
-                  Upgrades 3-buyer sandbox to 5 buyers/run + 500 free monthly credits.
+  SCOUT_API_KEY   Optional free key (sk_scout_...) from:
+                  https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_cli
+                  Upgrades 3-buyer sandbox to 5 buyers/run + 1,000 free starter credits (code V4UDJKE3).
 `);
 }
 
