@@ -24,6 +24,13 @@
 claude mcp add --transport http scout https://scout.renlab.ai/mcp
 ```
 
+Or install as a native **Claude Code Plugin** (bundles the MCP server + `scout-buyers` skill):
+
+```bash
+/plugin marketplace add anzy-renlab-ai/scout-mcp
+/plugin install scout-buyers@scout-mcp
+```
+
 Immediately unlocks built-in slash commands in Claude Code:
 - `/mcp__scout__roast-pricing` — Roast a URL or pricing table and iterate until Readiness ≥ 75
 - `/mcp__scout__ab-showdown` — Forced-choice Option A vs Option B showdown
