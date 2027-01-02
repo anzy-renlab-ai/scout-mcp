@@ -1,0 +1,15 @@
+{
+  "name": "scout-mcp",
+  "description": "Adversarial North American buyer panels for SaaS pricing, landing copy, and PR diffs \u2014 as a Claude Code plugin & remote MCP server.",
+  "owner": {
+    "name": "anzy-renlab-ai",
+    "url": "https://github.com/anzy-renlab-ai"
+  },
+  "plugins": [
+    {
+      "name": "scout-buyers",
+      "source": "./",
+      "description": "Stress-test pricing pages, landing copy, and PR diffs against skeptical North American buyer panels before shipping (zero-key sandbox + 1,000 free credits via V4UDJKE3)."
+    }
+  ]
+}
