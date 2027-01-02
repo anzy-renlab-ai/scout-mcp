@@ -1,7 +1,7 @@
 {
   "name": "scout-buyers",
   "description": "Stress-test SaaS pricing pages, landing copy, feature specs, and git diffs against adversarial North American buyer panels inside Claude Code. Ships the scout-buyers skill and hosted Streamable HTTP MCP server (free zero-key sandbox; 1,000 starter credits with code V4UDJKE3).",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "anzy-renlab-ai",
     "url": "https://github.com/anzy-renlab-ai"
